@@ -50,3 +50,5 @@ function isPalindrome1(s: string): boolean {
 
     return true;
 };
+
+export {}; // file ko module banata hai, taaki dusri files se naam clash na ho
