@@ -21,3 +21,5 @@ function twoSum(numbers: number[], target: number): number[] {
 
     return [];
 }
+
+export {}; // file ko module banata hai, taaki dusri files se naam clash na ho
